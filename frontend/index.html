@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestión de Productos - Prueba Técnica</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gestión de Productos</h1>
+      <p>Prueba Técnica - 20 noviembre 2025</p>
+    </header>
+
+    <div class="controls">
+      <input type="number" id="idInput" placeholder="Ingrese ID del producto" min="1"/>
+      <button onclick="buscarPorId()">Buscar por ID</button>
+
+      <input type="text" id="categoriaInput" placeholder="Ej: Tecnología, Accesorios, Oficina"/>
+      <button onclick="buscarPorCategoria()">Buscar por Categoría</button>
+
+      <button class="btn-refresh" onclick="cargarTodos()">Mostrar Todos</button>
+    </div>
+
+    <div id="mensaje"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Categoría</th>
+          <th>Descripción</th>
+        </tr>
+      </thead>
+      <tbody id="tablaProductos">
+        <tr><td colspan="6">Cargando productos...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
